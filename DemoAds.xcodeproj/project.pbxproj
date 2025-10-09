@@ -17,9 +17,28 @@
 		F8CD8C5A46047418C0623B04 /* Pods-DemoAds.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DemoAds.release.xcconfig"; path = "Target Support Files/Pods-DemoAds/Pods-DemoAds.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+<<<<<<< HEAD
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		84A3FFD62E965A8100A0628F /* DemoAds */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+=======
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		84A3FFE62E965A8300A0628F /* Exceptions for "DemoAds" folder in "DemoAds" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 84A3FFD32E965A8100A0628F /* DemoAds */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		84A3FFD62E965A8100A0628F /* DemoAds */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				84A3FFE62E965A8300A0628F /* Exceptions for "DemoAds" folder in "DemoAds" target */,
+			);
+>>>>>>> 16bb7c6d9b7e057634ebec4b8cb8aeb7f8116e92
 			path = DemoAds;
 			sourceTree = "<group>";
 		};
