@@ -13,7 +13,8 @@ final class DemoVC: UIViewController {
     @IBOutlet private weak var adslotContainer: UIView!
     @IBOutlet private weak var adslotHeightConstraint: NSLayoutConstraint!
     
-    let adslot: Int = 13450
+    //Liên hệ bên admicro
+    let adslot: Int = 0
     
     var vcHandler: AdmSDK_StableViewHandler?
     var rID = UUID().uuidString
@@ -28,11 +29,12 @@ final class DemoVC: UIViewController {
             $0?.identifier = AdmSDK_SDKManager.shared.getHeightConstraintIdentifier()
         })
         
+        //Liên hệ bên admicro để có các thông tin param
         self.vcHandler = AdmSDK_SDKManager.shared.requestAds(adslots: [adslot],
                                                              rID: rID,
-                                                             postURLStr: "https://app.kenh14.vn/home",
-                                                             channel: "sport",
-                                                             channelCha: "the-thao, olympic-paris-2024",
+                                                             postURLStr: "",
+                                                             channel: "",
+                                                             channelCha: "",
                                                              tag: "",
                                                              isdetail: "",
                                                              urlType: .detail,

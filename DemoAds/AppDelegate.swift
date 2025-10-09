@@ -44,10 +44,10 @@ extension AppDelegate: AdmSDK_SDKManagerDelegate {
         }
         //Thông tin đăng kí với Admicro
         let userInfo = AdmSDK_SDKUserInfo(name: "A B C", email: "avc@gmail.com", phone: "+84123456789", address: "123123, 123123, 123123")
-        //Các config cần thiết để có thể chạy SDK (đây hiện tại đang là những thông tin để có thể test được))
-        let sdkInfoConfig = AdmSDK_SDKInfoConfig(appID: "670519688",
+        //Các config cần thiết để có thể chạy SDK liên hệ bên Admicro
+        let sdkInfoConfig = AdmSDK_SDKInfoConfig(appID: "",
                                                  isAdmicroApp: true,
-                                                 deviceID: "7B3CD314-86DE-4E8A-B904-ECC84CEC5BBD",
+                                                 deviceID: "",
                                                  userID: nil,
                                                  accessToken: nil,
                                                  userInfo: userInfo,
